@@ -1,0 +1,57 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+    color: #222;
+}
+
+h1 {
+    margin-bottom: 25px;
+    font-size: 32px;
+}
+
+#camera {
+    width: 500px;
+    height: 350px;
+
+    object-fit: cover;
+
+    background-color: #111;
+    border: 3px solid #333;
+    border-radius: 12px;
+}
+
+#botaoCamera {
+    margin-top: 20px;
+    padding: 12px 25px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #333;
+    color: white;
+
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#botaoCamera:hover {
+    background-color: #555;
+}
+
+#mensagem {
+    margin-top: 15px;
+    font-size: 17px;
+    font-weight: bold;
+}
